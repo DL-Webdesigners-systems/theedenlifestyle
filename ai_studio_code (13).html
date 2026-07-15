@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Eden Lifestyle | Premium Orchard & Nursery Bulawayo</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            800: '#166534',
+                            900: '#14532d',
+                            950: '#052e16',
+                        },
+                        accent: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex flex-col">
+                    <span class="font-serif text-xl sm:text-2xl font-bold text-primary-950 tracking-tight">The Eden Lifestyle</span>
+                    <span class="text-xs uppercase tracking-widest text-accent-600 font-semibold">Orchard & Nursery</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8 font-medium text-stone-600">
+                    <a href="#about" class="hover:text-primary-800 transition duration-150">Our Vision</a>
+                    <a href="#services" class="hover:text-primary-800 transition duration-150">Services</a>
+                    <a href="#catalogue" class="hover:text-primary-800 transition duration-150 font-semibold text-primary-950 flex items-center gap-1">
+                        <i class="fas fa-book-open text-xs"></i> Catalogue
+                    </a>
+                    <a href="#pricing" class="hover:text-primary-800 transition duration-150">Layby Plans</a>
+                    <a href="https://www.youtube.com/@Sinala-l9m" target="_blank" class="hover:text-primary-800 transition duration-150 flex items-center gap-1">
+                        <i class="fab fa-youtube text-red-600"></i> Sinala
+                    </a>
+                </div>
+                <div>
+                    <a href="https://wa.me/263772924948?text=Hello%20The%20Eden%20Lifestyle,%20I%20am%20interested%20in%20your%20orchard%20and%20nursery%20services!" 
+                       target="_blank" 
+                       class="inline-flex items-center justify-center px-5 py-2.5 border border-transparent text-sm font-semibold rounded-full text-white bg-primary-800 hover:bg-primary-900 shadow-sm hover:shadow transition-all duration-150 gap-2">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                        <span>Contact Us</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative bg-primary-950 text-white overflow-hidden py-24 lg:py-32">
+        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary-900 border border-primary-800 text-xs sm:text-sm text-emerald-300">
+                        <i class="fas fa-map-marker-alt"></i> Bulawayo, Zimbabwe
+                    </div>
+                    <!-- Headline -->
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+                        Supplier Of ALL Fruit Tree Varieties, Grafted and Non Grafted Exotic and Indigenous Fruit Trees That <span class="text-accent-400">Unlock & Unleash Your Financial Freedom</span> Through Generational Wealth
+                    </h1>
+                    <p class="text-lg sm:text-xl text-stone-300 max-w-2xl leading-relaxed">
+                        Secure your retirement and promote a healthy lifestyle. We guide and supply top-grade exotic & indigenous fruit trees built for regional investment.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#catalogue" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-base font-semibold rounded-lg text-primary-950 bg-accent-400 hover:bg-accent-500 shadow-lg hover:shadow-xl transition-all duration-150">
+                            <i class="fas fa-leaf mr-2"></i> Browse Our Catalogue
+                        </a>
+                        <a href="https://wa.me/263772924948?text=Hello,%20I%20want%20to%20consult%20about%20setting%20up%20an%20orchard." 
+                           target="_blank" 
+                           class="inline-flex items-center justify-center px-8 py-4 border border-white/20 text-base font-semibold rounded-lg text-white hover:bg-white/10 transition-all duration-150 gap-2">
+                            <i class="fab fa-whatsapp"></i> Chat with an Expert
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative">
+                    <div class="bg-primary-900/60 border border-primary-800 rounded-2xl p-8 backdrop-blur-sm space-y-6 shadow-2xl">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-accent-400 flex items-center justify-center text-primary-950">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <span class="text-xs uppercase tracking-wider text-accent-400 font-bold">Our Philosophy</span>
+                        </div>
+                        <blockquote class="font-serif text-xl sm:text-2xl italic leading-relaxed text-stone-100">
+                            "Quality Can Never Be Substituted... Compromise Can Never Be A Better Solution."
+                        </blockquote>
+                        <hr class="border-primary-800">
+                        <p class="text-sm text-stone-300">
+                            <strong class="text-white">Our Health & Our Wealth In God's Way.</strong> Partner with us to create regional self-reliance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MISSION & VISION SECTION -->
+    <section id="about" class="py-20 lg:py-24 bg-white border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-primary-800 font-bold">Our Philosophy</h2>
+                <p class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-primary-950">Empowering Regional Self-Reliance</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Mission Card -->
+                <div class="bg-stone-50 rounded-2xl p-8 lg:p-12 border border-stone-200/60 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-800 flex items-center justify-center text-xl shadow-inner">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-primary-950">Our Mission</h3>
+                        <p class="text-stone-600 leading-relaxed text-base sm:text-lg">
+                            To help farmers unlock and unleash their financial freedom in creating retirement investments and generational wealth. We promote a healthy lifestyle and wellbeing the Eden Lifestyle way.
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-stone-200 mt-6 text-sm font-semibold text-primary-800">
+                        Our Health & Our Wealth In God's Way
+                    </div>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="bg-stone-50 rounded-2xl p-8 lg:p-12 border border-stone-200/60 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-800 flex items-center justify-center text-xl shadow-inner">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-primary-950">Our Vision</h3>
+                        <p class="text-stone-600 leading-relaxed text-base sm:text-lg">
+                            To faithfully guide and supply farmers with top-grade grafted and non-grafted exotic and indigenous fruit trees that are ideal for regional investment, creating food security and financial independence at retirement.
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-stone-200 mt-6 text-sm font-semibold text-primary-800">
+                        Ideal For Investment in Our Region
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE CATALOGUE SECTION -->
+    <section id="catalogue" class="py-20 lg:py-24 bg-stone-100 border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-primary-800 font-bold">Nursery Stock</h2>
+                <p class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-primary-950">Our Complete Botanical Catalogue</p>
+                <p class="text-stone-600 text-lg">We stock a highly diverse range of carefully reared plants tailored for local climates and optimal yield productivity.</p>
+            </div>
+
+            <!-- Catalogue Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- 1. Grafted & Exotic Fruit Trees -->
+                <div class="bg-white rounded-2xl p-8 border border-stone-200 shadow-sm space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 border-b border-stone-100 pb-4">
+                            <span class="text-3xl text-primary-800"><i class="fas fa-tree"></i></span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-primary-950">Grafted & Exotic Fruits</h3>
+                                <p class="text-xs text-stone-500">Cultivated for robust high yields</p>
+                            </div>
+                        </div>
+                        <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-stone-700">
+                            <li class="flex items-center gap-1.5">🍊 Orange</li>
+                            <li class="flex items-center gap-1.5">🍊 Nartjie</li>
+                            <li class="flex items-center gap-1.5">🍈 Litchie</li>
+                            <li class="flex items-center gap-1.5">🥭 Mango</li>
+                            <li class="flex items-center gap-1.5">🍑 Nectarine</li>
+                            <li class="flex items-center gap-1.5">🍒 Plum</li>
+                            <li class="flex items-center gap-1.5">🍐 Pear</li>
+                            <li class="flex items-center gap-1.5">🍒 Peach</li>
+                            <li class="flex items-center gap-1.5">🥝 Kiwi</li>
+                            <li class="flex items-center gap-1.5">🍋 Grapefruit</li>
+                            <li class="flex items-center gap-1.5">🍎 Apple</li>
+                            <li class="flex items-center gap-1.5">🥑 Avocado</li>
+                            <li class="flex items-center gap-1.5">🍏 Custard Apple</li>
+                            <li class="flex items-center gap-1.5">🥜 Cashew Nut</li>
+                            <li class="flex items-center gap-1.5">🥜 Almond Nut</li>
+                            <li class="flex items-center gap-1.5">🥜 Macadamia Nut</li>
+                            <li class="flex items-center gap-1.5">🥜 Pecan Nut</li>
+                            <li class="flex items-center gap-1.5">🥜 Chestnut</li>
+                            <li class="flex items-center gap-1.5">🫐 Blueberries</li>
+                            <li class="flex items-center gap-1.5">🍇 Grapes</li>
+                            <li class="flex items-center gap-1.5">🌿 Figs</li>
+                            <li class="flex items-center gap-1.5">🍓 Mulberry</li>
+                            <li class="flex items-center gap-1.5">🍋 Grafted Lemon</li>
+                            <li class="flex items-center gap-1.5">🌵 Dragon Fruit</li>
+                            <li class="flex items-center gap-1.5">🫒 Olives</li>
+                            <li class="flex items-center gap-1.5">🍎 Pomegranate</li>
+                            <li class="flex items-center gap-1.5">🍑 Apricot</li>
+                            <li class="flex items-center gap-1.5">🍒 Cherries</li>
+                            <li class="flex items-center gap-1.5">🍠 Sweet Potato</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-stone-100">
+                        <a href="https://wa.me/263772924948?text=Hello,%20I%20am%20inquiring%20about%20your%20Grafted%20and%20Exotic%20fruit%20trees." 
+                           target="_blank" 
+                           class="w-full text-center block text-xs font-bold text-primary-800 hover:text-primary-950 uppercase tracking-wider">
+                            Inquire About Exotics <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Non-Grafted Fruit Trees -->
+                <div class="bg-white rounded-2xl p-8 border border-stone-200 shadow-sm space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 border-b border-stone-100 pb-4">
+                            <span class="text-3xl text-primary-800"><i class="fas fa-seedling"></i></span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-primary-950">Non-Grafted Fruits</h3>
+                                <p class="text-xs text-stone-500">Natural seedlings & hardy rootstock</p>
+                            </div>
+                        </div>
+                        <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-stone-700">
+                            <li class="flex items-center gap-1.5">🍎 Rose Apple</li>
+                            <li class="flex items-center gap-1.5">🍋 Lemon Seedlings</li>
+                            <li class="flex items-center gap-1.5">🍏 Guava</li>
+                            <li class="flex items-center gap-1.5">🍓 Raspberry</li>
+                            <li class="flex items-center gap-1.5">🍇 Granadilla</li>
+                            <li class="flex items-center gap-1.5">🍌 Banana</li>
+                            <li class="flex items-center gap-1.5">🥭 Local Pawpaw</li>
+                            <li class="flex items-center gap-1.5">🥭 Hybrid Pawpaw</li>
+                            <li class="flex items-center gap-1.5">🟣 Passion Fruit</li>
+                            <li class="flex items-center gap-1.5">🍓 Strawberry</li>
+                            <li class="flex items-center gap-1.5">🌱 Cassava</li>
+                            <li class="flex items-center gap-1.5">🍈 Soursop</li>
+                            <li class="flex items-center gap-1.5">🍐 Loquat</li>
+                            <li class="flex items-center gap-1.5">🍎 Mexican Apple</li>
+                            <li class="flex items-center gap-1.5">🥜 Standard Pecan</li>
+                            <li class="flex items-center gap-1.5">🥥 Coconut</li>
+                            <li class="flex items-center gap-1.5">🍅 Tree Tomato</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-stone-100">
+                        <a href="https://wa.me/263772924948?text=Hello,%20I%20am%20inquiring%20about%20your%20Non-Grafted%20fruit%20trees." 
+                           target="_blank" 
+                           class="w-full text-center block text-xs font-bold text-primary-800 hover:text-primary-950 uppercase tracking-wider">
+                            Inquire About Non-Grafted <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Indigenous Fruit Trees -->
+                <div class="bg-white rounded-2xl p-8 border border-stone-200 shadow-sm space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 border-b border-stone-100 pb-4">
+                            <span class="text-3xl text-primary-800"><i class="fas fa-globe-africa"></i></span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-primary-950">Indigenous Trees</h3>
+                                <p class="text-xs text-stone-500">Resilient native species</p>
+                            </div>
+                        </div>
+                        <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-stone-700">
+                            <li class="flex items-center gap-1.5">🌿 Tamarind</li>
+                            <li class="flex items-center gap-1.5">🌱 Moringa</li>
+                            <li class="flex items-center gap-1.5">🌳 Mnyi</li>
+                            <li class="flex items-center gap-1.5">🌳 Xakuxaku</li>
+                            <li class="flex items-center gap-1.5">🌳 Mviyo</li>
+                            <li class="flex items-center gap-1.5">🌳 Mqokolo</li>
+                            <li class="flex items-center gap-1.5">🌳 Mthunduluka</li>
+                            <li class="flex items-center gap-1.5">🌳 Mkhemeswane</li>
+                            <li class="flex items-center gap-1.5">🌳 Mtshwankela</li>
+                            <li class="flex items-center gap-1.5">🌳 Mbumbulu</li>
+                            <li class="flex items-center gap-1.5">🌳 Baobab</li>
+                            <li class="flex items-center gap-1.5">🌳 Isagogwana</li>
+                            <li class="flex items-center gap-1.5">🌳 Umgugudu</li>
+                            <li class="flex items-center gap-1.5">🌳 Umvebe</li>
+                            <li class="flex items-center gap-1.5">🌳 Umdlawuzo</li>
+                            <li class="flex items-center gap-1.5">🌳 Mgojomba</li>
+                            <li class="flex items-center gap-1.5">🌳 Bhunzu</li>
+                            <li class="flex items-center gap-1.5">🌳 Mhagawuwe</li>
+                            <li class="flex items-center gap-1.5">🌳 Amahobohobo</li>
+                            <li class="flex items-center gap-1.5">🌳 Iqokolo</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-stone-100">
+                        <a href="https://wa.me/263772924948?text=Hello,%20I%20am%20inquiring%20about%20your%20Indigenous%20fruit%20trees." 
+                           target="_blank" 
+                           class="w-full text-center block text-xs font-bold text-primary-800 hover:text-primary-950 uppercase tracking-wider">
+                            Inquire About Indigenous <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Shade & Timber Trees -->
+                <div class="bg-white rounded-2xl p-8 border border-stone-200 shadow-sm space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 border-b border-stone-100 pb-4">
+                            <span class="text-3xl text-primary-800"><i class="fas fa-cloud-sun"></i></span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-primary-950">Shade Trees</h3>
+                                <p class="text-xs text-stone-500">Perfect for landscaping & windbreaks</p>
+                            </div>
+                        </div>
+                        <ul class="mt-6 space-y-3 text-sm text-stone-700">
+                            <li class="flex items-center gap-2"><i class="fas fa-chevron-right text-xs text-primary-800"></i> Siringa</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-chevron-right text-xs text-primary-800"></i> Mkhaya</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-chevron-right text-xs text-primary-800"></i> Jacaranda</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-chevron-right text-xs text-primary-800"></i> Other Varieties (On Request)</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-stone-100">
+                        <a href="https://wa.me/263772924948?text=Hello,%20I%20am%20inquiring%20about%20your%20Shade%20Trees." 
+                           target="_blank" 
+                           class="w-full text-center block text-xs font-bold text-primary-800 hover:text-primary-950 uppercase tracking-wider">
+                            Inquire About Shade Trees <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. Culinary & Medicinal Herbs -->
+                <div class="bg-white rounded-2xl p-8 border border-stone-200 shadow-sm space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 border-b border-stone-100 pb-4">
+                            <span class="text-3xl text-primary-800"><i class="fas fa-mortar-pestle"></i></span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-primary-950">Medicinal & Culinary Herbs</h3>
+                                <p class="text-xs text-stone-500">Aromatic, defensive & health boosting</p>
+                            </div>
+                        </div>
+                        <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-stone-700">
+                            <li>1. Rosemary</li>
+                            <li>2. Lemon Grass</li>
+                            <li>3. Basil</li>
+                            <li>4. Mint</li>
+                            <li>5. Wormwood</li>
+                            <li>6. Cayenne Pepper</li>
+                            <li>7. Stinging Nettle</li>
+                            <li>8. Bay Leaf</li>
+                            <li>9. Snake Repellent</li>
+                            <li>10. Lavender</li>
+                            <li>11. Turmeric</li>
+                            <li>12. Black Pepper</li>
+                            <li>13. Toothache Flower</li>
+                            <li>14. Cinnamon</li>
+                            <li>15. Cloves</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-stone-100">
+                        <a href="https://wa.me/263772924948?text=Hello,%20I%20am%20inquiring%20about%20your%20Herbs%20and%20Repellents." 
+                           target="_blank" 
+                           class="w-full text-center block text-xs font-bold text-primary-800 hover:text-primary-950 uppercase tracking-wider">
+                            Inquire About Herbs <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. Ornamentals & Flowers -->
+                <div class="bg-white rounded-2xl p-8 border border-stone-200 shadow-sm space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 border-b border-stone-100 pb-4">
+                            <span class="text-3xl text-primary-800"><i class="fas fa-spa"></i></span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-primary-950">Ornamental Shrubs</h3>
+                                <p class="text-xs text-stone-500">Add elegant floral layout aesthetics</p>
+                            </div>
+                        </div>
+                        <ul class="mt-6 space-y-3 text-sm text-stone-700">
+                            <li class="flex items-center gap-2">💐🌺 Roses</li>
+                            <li class="flex items-center gap-2">🌴 Palms</li>
+                            <li class="flex items-center gap-2">🌿 Crotons</li>
+                            <li class="flex items-center gap-2">🌿 Jurantas</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-stone-100">
+                        <a href="https://wa.me/263772924948?text=Hello,%20I%20am%20inquiring%20about%20your%20Ornamental%20Shrubs%20and%20Flowers." 
+                           target="_blank" 
+                           class="w-full text-center block text-xs font-bold text-primary-800 hover:text-primary-950 uppercase tracking-wider">
+                            Inquire About Ornamentals <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-20 lg:py-24 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-primary-800 font-bold">Services & Solutions</h2>
+                <p class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-primary-950">Professional Agricultural Care</p>
+                <p class="text-stone-600 text-lg">From concept to continuous growth, we offer comprehensive services to ensure your orchard thrives.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-200 space-y-4">
+                    <div class="text-accent-500 text-2xl"><i class="fas fa-comments"></i></div>
+                    <h3 class="font-serif text-xl font-bold text-primary-950">Expert Consultancy</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Personalized advisory on species selection and field planning. Priced at just $25, or completely free when you purchase your trees.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-200 space-y-4">
+                    <div class="text-accent-500 text-2xl"><i class="fas fa-book-open"></i></div>
+                    <h3 class="font-serif text-xl font-bold text-primary-950">Planting Guide</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Comprehensive structural guidelines for layout and early care. Offered at a standard fee or complimentary upon purchasing tree packages.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-200 space-y-4">
+                    <div class="text-accent-500 text-2xl"><i class="fas fa-seedling"></i></div>
+                    <h3 class="font-serif text-xl font-bold text-primary-950">Planting Services</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Professional execution to give your saplings the ideal start. Our trained staff handles the initial ground preparation and planting for a modest fee.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-200 space-y-4">
+                    <div class="text-accent-500 text-2xl"><i class="fas fa-code-branch"></i></div>
+                    <h3 class="font-serif text-xl font-bold text-primary-950">Grafting</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Specialized custom grafting solutions for optimal yields, resistance, and swift transitions to active bearing cycles.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white rounded-xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-200 space-y-4">
+                    <div class="text-accent-500 text-2xl"><i class="fas fa-spa"></i></div>
+                    <h3 class="font-serif text-xl font-bold text-primary-950">Germinating</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Highly monitored germination processes for exotic and indigenous seeds to maximize healthy viability rates.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white rounded-xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-200 space-y-4">
+                    <div class="text-accent-500 text-2xl"><i class="fas fa-tint"></i></div>
+                    <h3 class="font-serif text-xl font-bold text-primary-950">Plumbing & Drip Irrigation</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Precision-engineered water delivery setups tailored to your orchard's slope, topography, and direct hydration needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE INVESTMENT & LAYBY PLANS -->
+    <section id="pricing" class="py-20 lg:py-24 bg-white border-t border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <h2 class="text-xs uppercase tracking-widest text-primary-800 font-bold">Investment Structures</h2>
+                <p class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-primary-950">Flexible Layby & Accounts</p>
+                <p class="text-stone-600 text-lg">Secure your high-grade trees through affordable step-by-step payment terms tailored to your budget.</p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="flex justify-center mb-12">
+                <div class="inline-flex p-1 bg-stone-100 rounded-lg border border-stone-200/80">
+                    <button id="tab-12" onclick="switchPlan(12)" class="px-6 py-2.5 rounded-md text-sm font-semibold transition-all duration-150 bg-white text-primary-950 shadow-sm">
+                        12-Month Plan
+                    </button>
+                    <button id="tab-6" onclick="switchPlan(6)" class="px-6 py-2.5 rounded-md text-sm font-semibold transition-all duration-150 text-stone-600 hover:text-stone-900">
+                        6-Month Plan
+                    </button>
+                </div>
+            </div>
+
+            <!-- 12-Month Cards Container -->
+            <div id="plan-12-content" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 50 Trees -->
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-8 hover:border-primary-800 transition-colors duration-200">
+                    <h3 class="font-serif text-xl font-bold text-stone-700">Small Orchard Package</h3>
+                    <div class="mt-4 flex items-baseline">
+                        <span class="text-4xl font-extrabold text-primary-950">$45</span>
+                        <span class="text-stone-500 text-sm ml-1">/ month</span>
+                    </div>
+                    <ul class="mt-6 space-y-3.5 text-sm text-stone-600">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> <strong>50 Top-Grade Trees</strong></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Grafted or Indigenous options</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Layby safety program</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Planting guide included</li>
+                    </ul>
+                    <a href="https://wa.me/263772924948?text=Hello,%20I'm%20interested%20in%20the%2012-Month%20Plan%20for%2050%20Trees." 
+                       target="_blank" 
+                       class="mt-8 block w-full text-center py-3 px-4 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-semibold transition duration-150 text-sm">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- 75 Trees -->
+                <div class="bg-stone-50 border-2 border-primary-800 rounded-2xl p-8 relative shadow-lg">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-primary-800 text-white text-xs uppercase tracking-wider font-extrabold py-1 px-3.5 rounded-full">
+                        Most Popular
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-stone-700">Medium Orchard Package</h3>
+                    <div class="mt-4 flex items-baseline">
+                        <span class="text-4xl font-extrabold text-primary-950">$60</span>
+                        <span class="text-stone-500 text-sm ml-1">/ month</span>
+                    </div>
+                    <ul class="mt-6 space-y-3.5 text-sm text-stone-600">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> <strong>75 Top-Grade Trees</strong></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Grafted or Indigenous options</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Layby safety program</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Planting guide included</li>
+                    </ul>
+                    <a href="https://wa.me/263772924948?text=Hello,%20I'm%20interested%20in%20the%2012-Month%20Plan%20for%2075%20Trees." 
+                       target="_blank" 
+                       class="mt-8 block w-full text-center py-3 px-4 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-semibold transition duration-150 text-sm">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- 100 Trees -->
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-8 hover:border-primary-800 transition-colors duration-200 sm:col-span-2 lg:col-span-1">
+                    <h3 class="font-serif text-xl font-bold text-stone-700">Enterprise Investment</h3>
+                    <div class="mt-4 flex items-baseline">
+                        <span class="text-4xl font-extrabold text-primary-950">$70</span>
+                        <span class="text-stone-500 text-sm ml-1">/ month</span>
+                    </div>
+                    <ul class="mt-6 space-y-3.5 text-sm text-stone-600">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> <strong>100 Top-Grade Trees</strong></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Grafted or Indigenous options</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Layby safety program</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> Planting guide included</li>
+                    </ul>
+                    <a href="https://wa.me/263772924948?text=Hello,%20I'm%20interested%20in%20the%2012-Month%20Plan%20for%20100%20Trees." 
+                       target="_blank" 
+                       class="mt-8 block w-full text-center py-3 px-4 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-semibold transition duration-150 text-sm">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+
+            <!-- 6-Month Cards Container (Hidden by default) -->
+            <div id="plan-6-content" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 hidden">
+                <!-- 25 Trees -->
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 hover:border-primary-800 transition-colors duration-200">
+                    <h3 class="font-serif text-lg font-bold text-stone-700">Starter Plan</h3>
+                    <div class="mt-3 flex items-baseline">
+                        <span class="text-3xl font-extrabold text-primary-950">$45</span>
+                        <span class="text-stone-500 text-xs ml-1">/ mo (6 mos)</span>
+                    </div>
+                    <ul class="mt-5 space-y-3 text-xs text-stone-600">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> <strong>25 Trees Package</strong></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> High-Grade Selection</li>
+                    </ul>
+                    <a href="https://wa.me/263772924948?text=Hello,%20I'm%20interested%20in%20the%206-Month%20Plan%20for%2025%20Trees." 
+                       target="_blank" 
+                       class="mt-6 block w-full text-center py-2.5 px-4 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-semibold transition duration-150 text-xs">
+                        Inquire
+                    </a>
+                </div>
+
+                <!-- 50 Trees -->
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 hover:border-primary-800 transition-colors duration-200">
+                    <h3 class="font-serif text-lg font-bold text-stone-700">Small Orchard</h3>
+                    <div class="mt-3 flex items-baseline">
+                        <span class="text-3xl font-extrabold text-primary-950">$75</span>
+                        <span class="text-stone-500 text-xs ml-1">/ mo (6 mos)</span>
+                    </div>
+                    <ul class="mt-5 space-y-3 text-xs text-stone-600">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> <strong>50 Trees Package</strong></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> High-Grade Selection</li>
+                    </ul>
+                    <a href="https://wa.me/263772924948?text=Hello,%20I'm%20interested%20in%20the%206-Month%20Plan%20for%2050%20Trees." 
+                       target="_blank" 
+                       class="mt-6 block w-full text-center py-2.5 px-4 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-semibold transition duration-150 text-xs">
+                        Inquire
+                    </a>
+                </div>
+
+                <!-- 75 Trees -->
+                <div class="bg-stone-50 border-2 border-primary-800 rounded-2xl p-6 relative shadow">
+                    <h3 class="font-serif text-lg font-bold text-stone-700">Medium Orchard</h3>
+                    <div class="mt-3 flex items-baseline">
+                        <span class="text-3xl font-extrabold text-primary-950">$100</span>
+                        <span class="text-stone-500 text-xs ml-1">/ mo (6 mos)</span>
+                    </div>
+                    <ul class="mt-5 space-y-3 text-xs text-stone-600">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> <strong>75 Trees Package</strong></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> High-Grade Selection</li>
+                    </ul>
+                    <a href="https://wa.me/263772924948?text=Hello,%20I'm%20interested%20in%20the%206-Month%20Plan%20for%2075%20Trees." 
+                       target="_blank" 
+                       class="mt-6 block w-full text-center py-2.5 px-4 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-semibold transition duration-150 text-xs">
+                        Inquire
+                    </a>
+                </div>
+
+                <!-- 100 Trees -->
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 hover:border-primary-800 transition-colors duration-200">
+                    <h3 class="font-serif text-lg font-bold text-stone-700">Enterprise</h3>
+                    <div class="mt-3 flex items-baseline">
+                        <span class="text-3xl font-extrabold text-primary-950">$115</span>
+                        <span class="text-stone-500 text-xs ml-1">/ mo (6 mos)</span>
+                    </div>
+                    <ul class="mt-5 space-y-3 text-xs text-stone-600">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> <strong>100 Trees Package</strong></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-600"></i> High-Grade Selection</li>
+                    </ul>
+                    <a href="https://wa.me/263772924948?text=Hello,%20I'm%20interested%20in%20the%206-Month%20Plan%20for%20100%20Trees." 
+                       target="_blank" 
+                       class="mt-6 block w-full text-center py-2.5 px-4 rounded-lg bg-primary-800 hover:bg-primary-900 text-white font-semibold transition duration-150 text-xs">
+                        Inquire
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS & VIDEOS -->
+    <section class="py-20 lg:py-24 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Video Link Callout -->
+                <div class="lg:col-span-5 space-y-6">
+                    <h2 class="text-xs uppercase tracking-widest text-primary-800 font-bold">See Us in Action</h2>
+                    <h3 class="font-serif text-3xl font-bold text-primary-950 leading-tight">Watch Our Development Process</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        We document tree development, nursery progress, and client orchards on our official YouTube channel, <strong class="text-stone-800">Sinala</strong>. See the premium standard of our grafted cultivars firsthand.
+                    </p>
+                    <a href="https://www.youtube.com/@Sinala-l9m" 
+                       target="_blank" 
+                       class="inline-flex items-center gap-2 text-primary-800 font-bold hover:text-primary-950 transition-colors">
+                        <span>Visit our YouTube Channel (Sinala)</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Testimonials Grid -->
+                <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
+                    <div class="bg-white p-8 rounded-xl border border-stone-200 shadow-sm space-y-4">
+                        <div class="flex text-amber-500 gap-1"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-sm text-stone-600 leading-relaxed italic">"The grafted citrus and avocado trees are exceptionally resilient. They adjusted to my plot beautifully. Highly recommend their professional planting assistance!"</p>
+                        <div class="border-t border-stone-100 pt-3">
+                            <p class="text-xs uppercase font-bold text-primary-950">M. Sibanda</p>
+                            <p class="text-[10px] text-stone-500">Orchard Owner, Matabeleland North</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-xl border border-stone-200 shadow-sm space-y-4">
+                        <div class="flex text-amber-500 gap-1"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-sm text-stone-600 leading-relaxed italic">"The 12-month installment plan made it possible for us to plant 100 trees for retirement without immediate capital pressure. Friendly and reliable staff."</p>
+                        <div class="border-t border-stone-100 pt-3">
+                            <p class="text-xs uppercase font-bold text-primary-950">A. Ndlovu</p>
+                            <p class="text-[10px] text-stone-500">Retired Educator, Bulawayo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CALL TO ACTION (CTA) -->
+    <section class="bg-primary-950 text-white py-20 lg:py-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 relative z-10 space-y-8">
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
+                Ready to Invest in Your Future Wealth & Health?
+            </h2>
+            <p class="text-stone-300 text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed">
+                Start planning your orchard today. Message our WhatsApp service to review customized layout structures or confirm layby accounts.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/263772924948?text=Hello,%20I'm%20ready%20to%20start%20my%20Eden%20Lifestyle%20orchard%20plan." 
+                   target="_blank" 
+                   class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-base font-semibold rounded-lg text-primary-950 bg-accent-400 hover:bg-accent-500 shadow-lg hover:shadow-xl transition-all duration-150 gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i> Send WhatsApp Message
+                </a>
+                <a href="tel:+263772924948" 
+                   class="inline-flex items-center justify-center px-8 py-4 border border-white/20 text-base font-semibold rounded-lg text-white hover:bg-white/10 transition-all duration-150 gap-2">
+                    <i class="fas fa-phone-alt"></i> Call +263 772 924 948
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-8 items-center border-b border-stone-800 pb-12 mb-8">
+                <div class="md:col-span-6 space-y-3">
+                    <div class="flex-shrink-0 flex flex-col">
+                        <span class="font-serif text-2xl font-bold text-white tracking-tight">The Eden Lifestyle</span>
+                        <span class="text-xs uppercase tracking-widest text-accent-400 font-semibold">Orchard & Nursery</span>
+                    </div>
+                    <p class="text-sm text-stone-500 max-w-sm">"Quality Can Never Be Substituted... Compromise Can Never Be A Better Solution."</p>
+                </div>
+                <div class="md:col-span-6 md:text-right space-y-2 text-sm">
+                    <p class="text-white font-medium">Contact & Support</p>
+                    <p>Bulawayo, Zimbabwe</p>
+                    <p>WhatsApp: <a href="https://wa.me/263772924948" class="text-accent-400 hover:underline">+263 772 924 948</a></p>
+                    <p>YouTube: <a href="https://www.youtube.com/@Sinala-l9m" class="text-accent-400 hover:underline">Sinala Channel</a></p>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-stone-600 space-y-4 sm:space-y-0">
+                <p>&copy; 2026 The Eden Lifestyle Orchard and Nursery. All rights reserved.</p>
+                <p>Designed for premium quality, generational wealth & regional self-reliance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPT FOR PLAN TOGGLE -->
+    <script>
+        function switchPlan(months) {
+            const tab12 = document.getElementById('tab-12');
+            const tab6 = document.getElementById('tab-6');
+            const content12 = document.getElementById('plan-12-content');
+            const content6 = document.getElementById('plan-6-content');
+
+            if (months === 12) {
+                tab12.className = "px-6 py-2.5 rounded-md text-sm font-semibold transition-all duration-150 bg-white text-primary-950 shadow-sm";
+                tab6.className = "px-6 py-2.5 rounded-md text-sm font-semibold transition-all duration-150 text-stone-600 hover:text-stone-900";
+                content12.classList.remove('hidden');
+                content6.classList.add('hidden');
+            } else {
+                tab6.className = "px-6 py-2.5 rounded-md text-sm font-semibold transition-all duration-150 bg-white text-primary-950 shadow-sm";
+                tab12.className = "px-6 py-2.5 rounded-md text-sm font-semibold transition-all duration-150 text-stone-600 hover:text-stone-900";
+                content6.classList.remove('hidden');
+                content12.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
